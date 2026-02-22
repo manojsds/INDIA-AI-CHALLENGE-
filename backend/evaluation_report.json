@@ -1,0 +1,147 @@
+{
+  "overall_metrics": {
+    "accuracy": 0.6,
+    "macro_precision": 0.7119,
+    "macro_recall": 0.5952,
+    "macro_f1": 0.5925,
+    "total_samples": 45,
+    "correct_predictions": 27
+  },
+  "per_category": {
+    "Agricultural Products": {
+      "true_positives": 2,
+      "false_positives": 1,
+      "false_negatives": 1,
+      "count": 3,
+      "precision": 0.6667,
+      "recall": 0.6667,
+      "f1": 0.6667
+    },
+    "Textiles & Apparel": {
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 4,
+      "count": 4,
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0
+    },
+    "Food & Beverages": {
+      "true_positives": 3,
+      "false_positives": 3,
+      "false_negatives": 0,
+      "count": 3,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6667
+    },
+    "Manufacturing": {
+      "true_positives": 0,
+      "false_positives": 6,
+      "false_negatives": 0,
+      "count": 0,
+      "precision": 0.0,
+      "recall": 0,
+      "f1": 0
+    },
+    "Electronics": {
+      "true_positives": 2,
+      "false_positives": 0,
+      "false_negatives": 1,
+      "count": 3,
+      "precision": 1.0,
+      "recall": 0.6667,
+      "f1": 0.8
+    },
+    "Handicrafts": {
+      "true_positives": 3,
+      "false_positives": 7,
+      "false_negatives": 0,
+      "count": 3,
+      "precision": 0.3,
+      "recall": 1.0,
+      "f1": 0.4615
+    },
+    "Spices & Condiments": {
+      "true_positives": 4,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "count": 4,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "Leather & Leather Goods": {
+      "true_positives": 2,
+      "false_positives": 0,
+      "false_negatives": 1,
+      "count": 3,
+      "precision": 1.0,
+      "recall": 0.6667,
+      "f1": 0.8
+    },
+    "Pharmaceuticals": {
+      "true_positives": 1,
+      "false_positives": 0,
+      "false_negatives": 2,
+      "count": 3,
+      "precision": 1.0,
+      "recall": 0.3333,
+      "f1": 0.5
+    },
+    "Metal & Metal Products": {
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 3,
+      "count": 3,
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0
+    },
+    "Ceramics & Pottery": {
+      "true_positives": 4,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "count": 4,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "Paper & Paper Products": {
+      "true_positives": 1,
+      "false_positives": 0,
+      "false_negatives": 2,
+      "count": 3,
+      "precision": 1.0,
+      "recall": 0.3333,
+      "f1": 0.5
+    },
+    "Furniture": {
+      "true_positives": 3,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "count": 3,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "Plastics & Polymers": {
+      "true_positives": 1,
+      "false_positives": 1,
+      "false_negatives": 2,
+      "count": 3,
+      "precision": 0.5,
+      "recall": 0.3333,
+      "f1": 0.4
+    },
+    "Chemical Products": {
+      "true_positives": 1,
+      "false_positives": 0,
+      "false_negatives": 2,
+      "count": 3,
+      "precision": 1.0,
+      "recall": 0.3333,
+      "f1": 0.5
+    }
+  }
+}

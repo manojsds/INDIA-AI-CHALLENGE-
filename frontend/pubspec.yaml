@@ -1,0 +1,27 @@
+name: msme_aidc_engine
+description: "AI-DCEE - MSME Digital Commerce Enablement Engine"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  http: ^1.1.0
+  provider: ^6.0.0
+  speech_to_text: ^6.4.0
+  flutter_tts: ^4.2.5
+  responsive_builder: ^0.7.0
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true

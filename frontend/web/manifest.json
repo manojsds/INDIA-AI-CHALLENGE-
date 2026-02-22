@@ -1,0 +1,12 @@
+{
+  "name": "AIM-DCEE - AI MSME Digital Commerce Enablement",
+  "short_name": "AIM-DCEE",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0B6E4F",
+  "description": "AI-driven MSME marketplace and digital commerce enablement platform",
+  "categories": ["business", "productivity"],
+  "screenshots": [],
+  "icons": []
+}

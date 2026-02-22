@@ -1,0 +1,26 @@
+snp_code,name,location,state,category_supported,operational_capacity,current_load,available_capacity,transaction_score
+SNP_BLR_SPICE,Bangalore Spices Hub,Bangalore,,Spices,1000,0,100,95.0
+SNP_BLR_DAIRY,Bangalore Dairy Network,Bangalore,,Dairy,600,0,100,92.0
+SNP_DEL_TEXT,Delhi Textiles Exchange,Delhi,,Textiles,900,0,100,88.0
+SNP_MUM_ELEC,Mumbai Electronics Hub,Mumbai,,Electronics,800,0,100,90.0
+SNP_KOL_GRAIN,Kolkata Grain Market,Kolkata,,Grains,500,0,100,85.0
+SNP_CHN_VEG,Chennai Vegetable Exchange,Chennai,,Vegetables,700,0,100,87.0
+SNP_HYD_DAIRY,Hyderabad Dairy Collective,Hyderabad,,Dairy,650,0,100,89.0
+SNP_PUN_SPICE,Pune Spice Traders,Pune,,Spices,750,0,100,91.0
+SNP_AHM_TEXT,Ahmedabad Textile Network,Ahmedabad,,Textiles,820,0,100,86.0
+SNP_JAI_HAND,Jaipur Handicraft Hub,Jaipur,,Other,400,0,100,83.0
+SNP_LKO_GRAIN,Lucknow Grain Depot,Lucknow,,Grains,520,0,100,84.0
+SNP_CHD_AGRO,Chandigarh Agro Link,Chandigarh,,Agro Products,600,0,100,88.0
+SNP_CBE_TEXT,Coimbatore Textile Cluster,Coimbatore,,Textiles,880,0,100,90.0
+SNP_SUR_DAIRY,Surat Dairy Supply,Surat,,Dairy,580,0,100,86.5
+SNP_NAG_VEG,Nagpur Vegetable Hub,Nagpur,,Vegetables,640,0,100,85.5
+SNP_IND_ELEC,Indore Electronics Exchange,Indore,,Electronics,760,0,100,88.5
+SNP_BBSR_AGRO,Bhubaneswar Agro Market,Bhubaneswar,,Agro Products,550,0,100,84.5
+SNP_VSKP_FISH,Visakhapatnam Marine Supply,Visakhapatnam,,Other,470,0,100,82.0
+SNP_RAJ_SPICE,Rajkot Spices Warehouse,Rajkot,,Spices,690,0,100,87.5
+SNP_MYS_DAIRY,Mysuru Dairy Chain,Mysuru,,Dairy,620,0,100,86.0
+SNP_KCH_GRAIN,Kochi Grain Link,Kochi,,Grains,510,0,100,83.5
+SNP_GHY_AGRO,Guwahati Agro Exchange,Guwahati,,Agro Products,480,0,100,81.5
+SNP_PAT_TEXT,Patna Textile Hub,Patna,,Textiles,730,0,100,85.8
+SNP_BPL_ELEC,Bhopal Electronics Market,Bhopal,,Electronics,710,0,100,87.2
+SNP_RNC_VEG,Ranchi Vegetable Collective,Ranchi,,Vegetables,560,0,100,82.8

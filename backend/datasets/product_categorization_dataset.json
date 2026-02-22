@@ -1,0 +1,172 @@
+[
+  {
+    "id": 1,
+    "product_description": "Organic cotton sarees with traditional handloom weaving, eco-friendly natural dyes",
+    "sector": "Textile",
+    "main_category": "Clothing & Apparel",
+    "sub_category": "Sarees",
+    "nic_code": "13",
+    "attributes": {
+      "material": "Cotton",
+      "process": "Handloom",
+      "sustainability": "Eco-friendly",
+      "certification_required": ["Organic", "Handloom Mark"]
+    },
+    "compliance_tags": ["Textile Policy", "Handloom Act"],
+    "export_potential": "High",
+    "domain_expertise_required": "Textile & Garments"
+  },
+  {
+    "id": 2,
+    "product_description": "Eco-friendly coir mats for home and export, water-resistant, anti-slip",
+    "sector": "Manufacturing",
+    "main_category": "Home Furnishing",
+    "sub_category": "Floor Mats",
+    "nic_code": "16",
+    "attributes": {
+      "material": "Coir",
+      "features": ["Water-resistant", "Anti-slip"],
+      "sustainability": "Eco-friendly",
+      "certification_required": ["Quality Mark"]
+    },
+    "compliance_tags": ["Coir Board Regulations"],
+    "export_potential": "Medium",
+    "domain_expertise_required": "Home Furnishing & Decor"
+  },
+  {
+    "id": 3,
+    "product_description": "Red chilli powder pure and spicy grade A, vacuum packed for freshness",
+    "sector": "Food Processing",
+    "main_category": "Spices & Condiments",
+    "sub_category": "Ground Spices",
+    "nic_code": "10",
+    "attributes": {
+      "product_type": "Chilli Powder",
+      "grade": "Grade A",
+      "packaging": "Vacuum Packed",
+      "certification_required": ["FSSAI", "Spices Board"]
+    },
+    "compliance_tags": ["Food Safety Standards", "FSSAI License"],
+    "export_potential": "Very High",
+    "domain_expertise_required": "Spices & Food Products"
+  },
+  {
+    "id": 4,
+    "product_description": "Fresh dairy milk pasteurized in pouches, daily supply available",
+    "sector": "Dairy",
+    "main_category": "Dairy Products",
+    "sub_category": "Milk",
+    "nic_code": "10",
+    "attributes": {
+      "product_type": "Pasteurized Milk",
+      "packaging": "Pouches",
+      "supply_frequency": "Daily",
+      "certification_required": ["FSSAI", "ISI Mark"]
+    },
+    "compliance_tags": ["Food Safety Standards", "Dairy License"],
+    "export_potential": "Low",
+    "domain_expertise_required": "Dairy & Cold Chain"
+  },
+  {
+    "id": 5,
+    "product_description": "Basmati rice premium quality export grade long grain aromatic",
+    "sector": "Agriculture",
+    "main_category": "Grains & Cereals",
+    "sub_category": "Rice",
+    "nic_code": "01",
+    "attributes": {
+      "variety": "Basmati",
+      "grade": "Premium Export",
+      "grain_type": "Long Grain",
+      "certification_required": ["APEDA", "Export License"]
+    },
+    "compliance_tags": ["APEDA Regulations", "Phytosanitary Certificate"],
+    "export_potential": "Very High",
+    "domain_expertise_required": "Agricultural Commodities"
+  },
+  {
+    "id": 6,
+    "product_description": "Leather handbags genuine cowhide with brass fittings handcrafted",
+    "sector": "Leather Goods",
+    "main_category": "Fashion Accessories",
+    "sub_category": "Bags",
+    "nic_code": "15",
+    "attributes": {
+      "material": "Genuine Leather",
+      "leather_type": "Cowhide",
+      "process": "Handcrafted",
+      "certification_required": ["Leather Mark"]
+    },
+    "compliance_tags": ["Leather Development Regulations"],
+    "export_potential": "High",
+    "domain_expertise_required": "Leather & Fashion Accessories"
+  },
+  {
+    "id": 7,
+    "product_description": "Herbal ayurvedic soap with neem tulsi and aloe vera chemical free",
+    "sector": "AYUSH",
+    "main_category": "Personal Care",
+    "sub_category": "Soaps",
+    "nic_code": "20",
+    "attributes": {
+      "type": "Ayurvedic",
+      "ingredients": ["Neem", "Tulsi", "Aloe Vera"],
+      "chemical_status": "Chemical-free",
+      "certification_required": ["AYUSH License", "GMP"]
+    },
+    "compliance_tags": ["Drugs and Cosmetics Act", "AYUSH Regulations"],
+    "export_potential": "High",
+    "domain_expertise_required": "Ayurvedic & Personal Care"
+  },
+  {
+    "id": 8,
+    "product_description": "Bamboo furniture eco friendly chairs and tables lightweight durable",
+    "sector": "Furniture",
+    "main_category": "Furniture & Fixtures",
+    "sub_category": "Bamboo Furniture",
+    "nic_code": "31",
+    "attributes": {
+      "material": "Bamboo",
+      "sustainability": "Eco-friendly",
+      "products": ["Chairs", "Tables"],
+      "certification_required": ["ISI Mark"]
+    },
+    "compliance_tags": ["Environment Protection Act"],
+    "export_potential": "Medium",
+    "domain_expertise_required": "Furniture & Home Decor"
+  },
+  {
+    "id": 9,
+    "product_description": "Solar LED street lights with automatic sensors 50W energy saving",
+    "sector": "Electronics",
+    "main_category": "Lighting Solutions",
+    "sub_category": "Solar Lights",
+    "nic_code": "27",
+    "attributes": {
+      "power_source": "Solar",
+      "wattage": "50W",
+      "features": ["Automatic Sensor", "Energy Saving"],
+      "certification_required": ["BIS", "ISI Mark"]
+    },
+    "compliance_tags": ["BIS Standards", "Energy Conservation Act"],
+    "export_potential": "High",
+    "domain_expertise_required": "Electronics & Renewable Energy"
+  },
+  {
+    "id": 10,
+    "product_description": "Turmeric powder pure organic certified 100% natural anti-inflammatory",
+    "sector": "Food Processing",
+    "main_category": "Spices & Condiments",
+    "sub_category": "Ground Spices",
+    "nic_code": "10",
+    "attributes": {
+      "product_type": "Turmeric Powder",
+      "certification": "Organic Certified",
+      "purity": "100% Natural",
+      "certification_required": ["FSSAI", "Organic India"]
+    },
+    "compliance_tags": ["Food Safety Standards", "Organic Certification"],
+    "export_potential": "Very High",
+    "domain_expertise_required": "Spices & Organic Products"
+  }
+]

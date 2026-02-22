@@ -1,0 +1,189 @@
+{
+  "document_validation_rules": {
+    "pan": {
+      "pattern": "^[A-Z]{5}[0-9]{4}[A-Z]{1}$",
+      "length": 10,
+      "description": "PAN Card format validation",
+      "example": "ABCDE1234F",
+      "mandatory": true
+    },
+    "gstin": {
+      "pattern": "^[0-9]{2}[A-Z]{4,6}[0-9]{4}[A-Z0-9]{1,3}$",
+      "length": "14-15",
+      "description": "GST Identification Number (flexible format)",
+      "example": "29ABCDE1234F1Z5 or 27PQRS5678K2Z7",
+      "mandatory": false,
+      "validation": "Flexible format: 2 digits + 4-6 letters + 4 digits + 1-3 chars"
+    },
+    "udyam": {
+      "pattern": "^UDYAM-[A-Z]{2}-[0-9]{2}-[0-9]{7}$",
+      "description": "Udyam Registration Number",
+      "example": "UDYAM-KA-29-0012345",
+      "mandatory": true
+    },
+    "aadhaar": {
+      "pattern": "^[2-9]{1}[0-9]{11}$",
+      "length": 12,
+      "description": "Aadhaar Card Number",
+      "example": "234567891234",
+      "mandatory": true,
+      "validation": "Should not start with 0 or 1"
+    },
+    "ifsc": {
+      "pattern": "^[A-Z]{4}0[A-Z0-9]{6}$",
+      "length": 11,
+      "description": "Bank IFSC Code",
+      "example": "SBIN0001234",
+      "mandatory": true
+    },
+    "mobile": {
+      "pattern": "^[6-9][0-9]{9}$",
+      "length": 10,
+      "description": "Indian Mobile Number",
+      "example": "9876543210",
+      "mandatory": true
+    },
+    "email": {
+      "pattern": "^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$",
+      "description": "Valid Email Address",
+      "example": "enterprise@example.com",
+      "mandatory": true
+    },
+    "pincode": {
+      "pattern": "^[1-9][0-9]{5}$",
+      "length": 6,
+      "description": "Indian Pincode",
+      "example": "560001",
+      "mandatory": true
+    }
+  },
+  "business_type_validations": {
+    "Proprietorship": {
+      "required_documents": ["PAN", "Aadhaar", "Bank Proof", "Udyam Certificate"],
+      "optional_documents": ["GST Certificate"],
+      "min_investment": 0,
+      "max_employees_micro": 9,
+      "max_employees_small": 49
+    },
+    "Partnership": {
+      "required_documents": ["PAN", "Partnership Deed", "Bank Proof", "Udyam Certificate"],
+      "optional_documents": ["GST Certificate"],
+      "min_partners": 2,
+      "max_partners": 20
+    },
+    "Private Limited": {
+      "required_documents": ["PAN", "CIN", "MoA", "AoA", "Bank Proof", "Udyam Certificate", "GST Certificate"],
+      "min_directors": 2,
+      "max_directors": 200
+    },
+    "LLP": {
+      "required_documents": ["PAN", "LLPIN", "LLP Agreement", "Bank Proof", "Udyam Certificate"],
+      "min_partners": 2
+    }
+  },
+  "sector_specific_compliance": {
+    "Food Processing": {
+      "mandatory_licenses": ["FSSAI License"],
+      "optional_certifications": ["ISO 22000", "HACCP", "Organic Certification"],
+      "inspection_required": true,
+      "shelf_life_declaration": true
+    },
+    "Textile": {
+      "mandatory_licenses": ["Textile Policy Compliance"],
+      "optional_certifications": ["Handloom Mark", "Silk Mark", "Wool Mark"],
+      "inspection_required": false,
+      "quality_standards": ["BIS", "ISO 9001"]
+    },
+    "Dairy": {
+      "mandatory_licenses": ["FSSAI License", "Dairy License"],
+      "optional_certifications": ["ISO 22000", "HACCP"],
+      "inspection_required": true,
+      "cold_chain_required": true
+    },
+    "Electronics": {
+      "mandatory_licenses": ["BIS License"],
+      "optional_certifications": ["ISO 9001", "CE Mark"],
+      "inspection_required": true,
+      "quality_standards": ["BIS", "ISI Mark"]
+    },
+    "AYUSH": {
+      "mandatory_licenses": ["AYUSH License", "Manufacturing License"],
+      "optional_certifications": ["GMP", "WHO-GMP"],
+      "inspection_required": true,
+      "quality_standards": ["Pharmacopoeia Standards"]
+    },
+    "Leather": {
+      "mandatory_licenses": ["Pollution Control Board NOC"],
+      "optional_certifications": ["Leather Mark", "Eco Label"],
+      "inspection_required": false,
+      "environmental_clearance": true
+    }
+  },
+  "msme_classification": {
+    "Micro": {
+      "manufacturing": {
+        "max_investment_cr": 1,
+        "max_turnover_cr": 5
+      },
+      "services": {
+        "max_investment_cr": 1,
+        "max_turnover_cr": 5
+      }
+    },
+    "Small": {
+      "manufacturing": {
+        "max_investment_cr": 10,
+        "max_turnover_cr": 50
+      },
+      "services": {
+        "max_investment_cr": 10,
+        "max_turnover_cr": 50
+      }
+    }
+  },
+  "risk_scoring_rules": {
+    "high_risk_indicators": [
+      "Mismatched PAN and GSTIN",
+      "Expired licenses",
+      "Negative transaction history",
+      "Incomplete documents",
+      "Blacklisted owner",
+      "Multiple failed verifications"
+    ],
+    "medium_risk_indicators": [
+      "Recently incorporated (< 6 months)",
+      "No transaction history",
+      "Missing optional certifications",
+      "Low production capacity"
+    ],
+    "low_risk_indicators": [
+      "All documents verified",
+      "Positive transaction history",
+      "Quality certifications present",
+      "Established business (> 2 years)"
+    ]
+  },
+  "compliance_checklist": {
+    "pre_submission": [
+      "Valid Udyam Registration",
+      "PAN-GSTIN alignment",
+      "Bank account verification",
+      "Aadhaar verification",
+      "Document completeness"
+    ],
+    "nsic_verification": [
+      "Physical inspection (if required)",
+      "License validity check",
+      "Product sample verification",
+      "Capacity verification",
+      "Quality certification check"
+    ],
+    "post_approval": [
+      "ONDC onboarding",
+      "Catalog creation",
+      "Logistics setup",
+      "Payment gateway integration",
+      "Training completion"
+    ]
+  }
+}

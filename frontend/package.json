@@ -1,0 +1,20 @@
+{
+  "name": "AIM-DCEE",
+  "version": "1.0.0",
+  "description": "MSME Digital Commerce Enablement Engine",
+  "main": "README.md",
+  "scripts": {
+    "start": "flutter run",
+    "build-apk": "flutter build apk",
+    "build-web": "flutter build web",
+    "analyze": "flutter analyze"
+  },
+  "platforms": [
+    "android",
+    "ios",
+    "web",
+    "windows",
+    "macos",
+    "linux"
+  ]
+}
